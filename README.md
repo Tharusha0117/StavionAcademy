@@ -1,8 +1,23 @@
 # stavionacademy
 
-![App Screenshot](1.png)
-
 A new Flutter project.
+
+## Screenshots
+
+<table style="width:100%">
+  <tr>
+    <td><img src="1.png" width="160"></td>
+    <td><img src="2.png" width="160"></td>
+    <td><img src="3.png" width="160"></td>
+  </tr>
+  <tr>
+    <td><img src="4.png" width="160"></td>
+    <td><img src="5.png" width="160"></td>
+    <td><img src="6.png" width="160"></td>
+  </tr>
+</table>
+
+---
 
 ## Getting Started
 
