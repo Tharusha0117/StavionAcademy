@@ -1,5 +1,7 @@
 # stavionacademy
 
+![App Screenshot](1.png)
+
 A new Flutter project.
 
 ## Getting Started
