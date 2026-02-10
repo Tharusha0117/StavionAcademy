@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "431904198",
+    "project_id": "stavionacademy",
+    "storage_bucket": "stavionacademy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431904198:android:86815a9c3d1bd601528ec7",
+        "android_client_info": {
+          "package_name": "com.example.stavionacademy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD95W4anOfq0wcbBQReSIyq4bu97wJQLPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
